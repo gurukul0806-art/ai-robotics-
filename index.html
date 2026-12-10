@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROBOVERSE | Future Technology</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#030817;color:white}
+header{position:sticky;top:0;background:#050b1fee;padding:18px;text-align:center;border-bottom:2px solid cyan;z-index:10}
+header h2{color:cyan;letter-spacing:4px}
+nav{margin-top:15px}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+nav a:hover{color:cyan}
+section{min-height:90vh;padding:75px 8%;display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;border-bottom:1px solid #12354d}
+.hero{text-align:center;background:radial-gradient(circle,#153d67,#030817 75%)}
+.hero h1{font-size:clamp(45px,8vw,85px);color:cyan;text-shadow:0 0 30px cyan}
+.hero h2{font-size:25px;margin:20px}
+.hero p{font-size:19px;margin:20px}
+.content{flex:1;min-width:270px}
+.content h1{font-size:38px;color:cyan;margin-bottom:20px}
+.content p,.content li{font-size:18px;line-height:1.8}
+ul{padding-left:25px}
+.robot{font-size:160px;filter:drop-shadow(0 0 25px cyan);animation:float 3s infinite}
+@keyframes float{50%{transform:translateY(-20px)}}
+.btn{padding:14px 25px;background:cyan;color:#00101b;border:0;border-radius:30px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;margin:10px;box-shadow:0 0 20px cyan}
+.btn:hover{background:white;transform:scale(1.08)}
+.cards{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;width:100%}
+.card{width:240px;padding:25px;background:#101d38;border:1px solid cyan;border-radius:20px;text-align:center;transition:.3s}
+.card:hover{transform:translateY(-12px);box-shadow:0 0 25px cyan}
+.card h2{color:cyan;margin:12px}
+.card p{line-height:1.6}
+.thanks{text-align:center;background:linear-gradient(135deg,#101044,#003c50)}
+.thanks h1{font-size:clamp(45px,8vw,80px);color:cyan;text-shadow:0 0 25px cyan}
+.thanks h2{margin:20px}
+footer{text-align:center;padding:25px;background:black;color:cyan}
+@media(max-width:600px){nav a{display:inline-block;margin:6px}section{padding:55px 7%}}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🤖 ROBOVERSE</h2>
+<nav>
+<a href="#home">HOME</a>
+<a href="#ai">AI</a>
+<a href="#robotics">ROBOTICS</a>
+<a href="#applications">APPLICATIONS</a>
+<a href="#future">FUTURE</a>
+<a href="#thanks">THANK YOU</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<div class="robot">🤖</div>
+<h1>ROBOVERSE</h1>
+<h2>THE FUTURE OF AI & ROBOTICS</h2>
+<p>Explore the world where imagination meets technology!</p>
+<a href="#ai" class="btn">EXPLORE NOW 🚀</a>
+<button class="btn" onclick="shareWebsite()">SHARE WEBSITE 📲</button>
+</div>
+</section>
+
+<section id="ai">
+<div class="content">
+<h1>01. ARTIFICIAL INTELLIGENCE</h1>
+<p>Artificial Intelligence is a technology that allows machines to perform tasks that usually require human intelligence.</p>
+<ul>
+<li>Machine Learning</li>
+<li>Understanding Languages</li>
+<li>Image Recognition</li>
+<li>Problem Solving</li>
+<li>Smart Predictions</li>
+</ul>
+</div>
+<div class="robot">🧠</div>
+</section>
+
+<section id="robotics">
+<div class="robot">🤖</div>
+<div class="content">
+<h1>02. ROBOTICS</h1>
+<p>Robotics is the science of designing, building and programming robots to perform different tasks.</p>
+<ul>
+<li>Industrial Robots</li>
+<li>Humanoid Robots</li>
+<li>Medical Robots</li>
+<li>Space Robots</li>
+<li>Educational Robots</li>
+</ul>
+</div>
+</section>
+
+<section id="applications">
+<div class="content">
+<h1>03. APPLICATIONS OF AI & ROBOTICS</h1>
+<div class="cards">
+<div class="card">
+<h1>🏥</h1>
+<h2>Healthcare</h2>
+<p>Helping doctors and assisting in medical procedures.</p>
+</div>
+<div class="card">
+<h1>🚀</h1>
+<h2>Space</h2>
+<p>Exploring planets and distant worlds.</p>
+</div>
+<div class="card">
+<h1>🏭</h1>
+<h2>Industries</h2>
+<p>Automating factories and production.</p>
+</div>
+<div class="card">
+<h1>🎓</h1>
+<h2>Education</h2>
+<p>Making learning smarter and interactive.</p>
+</div>
+<div class="card">
+<h1>🚗</h1>
+<h2>Transport</h2>
+<p>Developing intelligent transport systems.</p>
+</div>
+<div class="card">
+<h1>🌾</h1>
+<h2>Agriculture</h2>
+<p>Helping farmers monitor crops and soil.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="future">
+<div class="content">
+<h1>04. THE FUTURE OF TECHNOLOGY</h1>
+<p>AI and robotics will create exciting possibilities for the next generation.</p>
+<ul>
+<li>Smart Cities</li>
+<li>Advanced Space Missions</li>
+<li>Intelligent Assistants</li>
+<li>Robots Helping Humans</li>
+<li>Smarter Transportation</li>
+<li>Advanced Medical Technology</li>
+</ul>
+</div>
+<div class="robot">🌐</div>
+</section>
+
+<section class="thanks" id="thanks">
+<div>
+<div class="robot">🚀</div>
+<h1>THANK YOU!</h1>
+<h2>THE FUTURE BELONGS TO INNOVATORS</h2>
+<h2>JAI SWAMINARAYAN 🙏</h2>
+<br>
+<p>Presented by: Savinay Kumar Reddy</p>
+<p>Class 8 | Shree Swaminarayan Gurukul</p>
+<a href="#home" class="btn">BACK TO HOME ↑</a>
+<button class="btn" onclick="shareWebsite()">SHARE WITH FRIENDS 📲</button>
+</div>
+</section>
+
+<footer>
+© 2026 ROBOVERSE | THE FUTURE OF TECHNOLOGY
+</footer>
+
+<script>
+function shareWebsite(){
+const link=window.location.href;
+if(navigator.share){
+navigator.share({
+title:"ROBOVERSE - AI & ROBOTICS",
+text:"Explore my futuristic AI and Robotics website!",
+url:link
+}).catch(()=>{});
+}else{
+const msg="Explore my ROBOVERSE AI & Robotics website! "+link;
+window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank");
+}
+}
+</script>
+
+</body>
+</html>
